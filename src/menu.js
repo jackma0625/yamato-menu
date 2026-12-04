@@ -388,6 +388,12 @@ export const categories = [
         image: "/images/kids-chicken.webp",
       },
       {
+        name: "Panko Fish",
+        desc: "4 piezas de filete de tilapia empanizado con Panko japones",
+        price: 220,
+        image: "/images/panko-fish.webp",
+      },
+      {
         name: "Camarón Cantonés",
         desc: "camarones al vapor con jengible y cebollina",
         image: "/images/camaron-cantones.webp",
