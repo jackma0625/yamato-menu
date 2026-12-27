@@ -390,7 +390,7 @@ export const categories = [
       {
         name: "Panko Fish",
         desc: "4 piezas de filete de tilapia empanizado con Panko japones",
-        price: 220,
+        price: 199,
         image: "/images/panko-fish.webp",
       },
       {
