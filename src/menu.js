@@ -454,9 +454,9 @@ export const categories = [
       },
 
       {
-        name: "Azucar Moreno",
+        name: "Azucar Morena",
         image: "/images/milk-tea.webp",
-        desc: "Bubble Tea Azucar Moreno con leche",
+        desc: "Bubble Tea Azucar Morena con leche",
       
         options: [
           { name: "Sin Boba", price: 90 },
