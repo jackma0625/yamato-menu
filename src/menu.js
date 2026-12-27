@@ -412,7 +412,7 @@ export const categories = [
     category: "Bubble Tea",
     items: [
       {
-        name: "Clasica Bubble Tea",
+        name: "Clasica",
         image: "/images/milk-tea.webp",
         desc: "Bubble Tea clásico con leche",
       
@@ -424,8 +424,51 @@ export const categories = [
           { name: "Boba Manzana", price: 110 },
         ],
       },
+
       {
-        name: "Matcha Bubble Tea",
+        name: "Assam",
+        image: "/images/milk-tea.webp",
+        desc: "Bubble Tea Assam con leche",
+      
+        options: [
+          { name: "Sin Boba", price: 90 },
+          { name: "Boba Tapioca", price: 110 },
+          { name: "Boba Fresa", price: 110 },
+          { name: "Boba Mango", price: 110 },
+          { name: "Boba Manzana", price: 110 },
+        ],
+      },
+
+      {
+        name: "Taro",
+        image: "/images/milk-tea.webp",
+        desc: "Bubble Tea Taro con leche",
+      
+        options: [
+          { name: "Sin Boba", price: 90 },
+          { name: "Boba Tapioca", price: 110 },
+          { name: "Boba Fresa", price: 110 },
+          { name: "Boba Mango", price: 110 },
+          { name: "Boba Manzana", price: 110 },
+        ],
+      },
+
+      {
+        name: "Azucar Moreno",
+        image: "/images/milk-tea.webp",
+        desc: "Bubble Tea Azucar Moreno con leche",
+      
+        options: [
+          { name: "Sin Boba", price: 90 },
+          { name: "Boba Tapioca", price: 110 },
+          { name: "Boba Fresa", price: 110 },
+          { name: "Boba Mango", price: 110 },
+          { name: "Boba Manzana", price: 110 },
+        ],
+      },
+
+      {
+        name: "Matcha",
         image: "/images/milk-tea.webp",
         desc: "Té Matcha Japonés",
       
@@ -453,7 +496,7 @@ export const categories = [
         ],
       },
       {
-        name: "Fresa Bubble Tea",
+        name: "Fresa",
         image: "/images/milk-tea.webp",
         desc: "Bubble Tea de fresa con leche",
       
